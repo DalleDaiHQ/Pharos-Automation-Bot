@@ -51,7 +51,7 @@ A one-stop automation suite for the **Pharos Testnet** ecosystem. Run everything
 
 1. **Clone this Repo**
 ```bash
-git clone https://github.com/DalleDai/Pharos-Automation-Bot.git
+git clone https://github.com/DalleDaiHQ/Pharos-Automation-Bot.git
 cd Pharos-Automation-Bot
 ```
 
@@ -252,6 +252,6 @@ pip install web3==6.15.0 eth-account==0.11.0
 
 ## 🙌 Grow With Us
 ⭐ Star repo • 💬 Share with hunters • 💡 Suggest features  
-**Crafted with ❤️ by [CryptoDai3](https://t.me/cryptodai3) × [YetiDAO](https://t.me/YetiDAO)**  
+**Crafted with ❤️ by [DalleDai](https://t.me/dalle_dai) × [YetiDAO](https://t.me/YetiDAO)**  
 **MIT Licensed • Free to use and modify**
 nd the social tip feature is highlighted as a key capability of the new bot.
